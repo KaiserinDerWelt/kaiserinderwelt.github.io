@@ -1,2 +1,16 @@
-# kaiserin2025
-This is my website for 2025
+# Personal website
+
+Static site for GitHub Pages: plain HTML, CSS and one small script. No build step, no external requests.
+
+| Path | Content |
+| --- | --- |
+| `index.html` | German page (main language) |
+| `en/index.html` | English page |
+| `assets/style.css` | Styles for both pages |
+| `assets/slip.js` | Approve/reject step on the routing slip |
+| `assets/pug-de.svg`, `assets/pug-mx.svg` | Puggita: Bavarian on the German page, Mexican on the English page |
+| `assets/fonts/` | Big Shoulders and Hanken Grotesk (SIL Open Font License), self-hosted |
+
+Every text change must be made in both HTML files.
+
+Preview: `python3 -m http.server`, then open http://localhost:8000/

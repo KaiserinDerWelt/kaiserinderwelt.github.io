@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mariana De San Juan, AI Engineer</title>
+<meta name="description" content="AI Engineer and full-stack developer. AI agents, MCP servers and RAG with React, TypeScript, Python, .NET and Azure. English, Spanish, German.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="alternate" hreflang="de" href="https://kaiserinderwelt.github.io/kaiserinderwelt.github.io-V2/">
+<link rel="alternate" hreflang="en" href="https://kaiserinderwelt.github.io/kaiserinderwelt.github.io-V2/en/">
+<link rel="alternate" hreflang="x-default" href="https://kaiserinderwelt.github.io/kaiserinderwelt.github.io-V2/">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="top">
+  <header class="wrap bar">
+    <span class="role">AI Engineer and full-stack developer</span>
+    <nav aria-label="Main">
+      <a href="#work">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+    </nav>
+    <a href="../index.html" lang="de" hreflang="de">Deutsch</a>
+  </header>
+  <main id="main" class="wrap">
+    <h1 class="name"><span>Mariana</span> <span class="b">De San Juan</span></h1>
+    <div class="hero">
+    <div>
+      <p class="claim">I build AI agents that wait for approval before the critical step</p>
+      <p class="lead">Until then, they work autonomously: they read, check and prepare. I am an AI Engineer and full-stack developer with more than 10 years in software development. I connect agents to real business systems, with tests, documentation and an audit trail.</p>
+      <div class="links"><a class="btn main" href="#projects">See projects</a><a class="btn" href="https://www.linkedin.com/in/marianakdw">LinkedIn profile</a></div>
+    </div>
+    <div class="slip" role="group" aria-labelledby="slip-t">
+      <h2 id="slip-t">Routing slip, order 1042</h2>
+      <p class="note">Example of an agent run. The first three steps run autonomously. You approve the fourth.</p>
+      <ol>
+        <li><b>Read order</b><span>3 items, customer found</span></li>
+        <li><b>Check stock</b><span>2 in stock, 1 missing</span></li>
+        <li><b>Draft reorder</b><span>20 units from the usual supplier, $240</span></li>
+        <li class="gate"><b>Approval</b>
+          <div aria-live="polite">
+            <div data-when="waiting">The agent has stopped. Place this order?
+              <div class="acts"><button class="yes" data-part="yes" type="button">Approve</button><button data-part="no" type="button">Reject</button></div></div>
+            <span class="stamp" data-when="approved" hidden>Approved</span>
+            <span class="stamp" data-when="rejected" hidden>Rejected</span>
+          </div></li>
+        <li><b>Place order</b>
+          <div aria-live="polite">
+            <span data-when="waiting">Waiting for approval</span>
+            <span data-when="approved" hidden>Sent once and logged</span>
+            <span data-when="rejected" hidden>Nothing sent. Decision logged</span>
+            <div class="acts" data-when="approved rejected" hidden><button data-part="again" type="button">Start again</button></div>
+          </div></li>
+      </ol>
+    </div>
+    </div>
+  </main>
+</div>
+
+<section id="work"><div class="wrap">
+  <h2>What I work on</h2>
+  <p class="intro">I came to AI from rule-based automation. AI output is validated before it triggers an action.</p>
+  <dl class="areas">
+    <div><dt>Autonomous agents and MCP</dt><dd>Agents that complete tasks with tools on their own and ask for approval at critical steps, connected to business systems through MCP servers</dd></div>
+    <div><dt>Retrieval (RAG)</dt><dd>Chunking, embeddings and vector search, so answers rest on sources</dd></div>
+    <div><dt>Automation</dt><dd>Rule-based automation of recurring processes through APIs, for example in incident response</dd></div>
+    <div><dt>Full-stack development</dt><dd>Web applications and APIs that make agents and automations usable in a company</dd></div>
+  </dl>
+</div></section>
+
+<section id="tools" class="tools"><div class="wrap">
+  <h2>My tools</h2>
+  <p class="intro">My focus is Meta's open AI ecosystem: Llama and PyTorch, with WhatsApp as a channel and guard models that check inputs and outputs.</p>
+  <dl class="stacklist">
+    <div><dt>Models</dt><dd><ul><li>Llama</li><li>PyTorch</li><li>Llama Stack</li><li>Ollama</li><li>Azure OpenAI</li><li>Fine-tuning</li></ul></dd></div>
+    <div><dt>Agents</dt><dd><ul><li>MCP</li><li>Function calling</li><li>Prompt engineering</li><li>WhatsApp Cloud API</li></ul></dd></div>
+    <div><dt>AI safety</dt><dd><ul><li>Llama Guard</li><li>Prompt Guard</li></ul></dd></div>
+    <div><dt>RAG and data</dt><dd><ul><li>Supabase</li><li>pgvector</li><li>Azure AI Search</li><li>SQL Server</li></ul></dd></div>
+    <div><dt>Automation</dt><dd><ul><li>ServiceNow</li><li>Power Automate</li><li>PowerShell</li></ul></dd></div>
+    <div><dt>Development</dt><dd><ul><li>Python</li><li>TypeScript</li><li>React</li><li>C#</li><li>.NET</li><li>Azure</li></ul></dd></div>
+    <div><dt>Coding with AI</dt><dd><ul><li>Claude</li><li>OpenAI Codex</li></ul></dd></div>
+  </dl>
+</div></section>
+
+<section id="projects" class="projects"><div class="wrap">
+  <h2>Projects you can inspect</h2>
+  <article class="project">
+    <div>
+      <h3>PlaybooksWikis</h3>
+      <p>Security analysts need the right incident playbook quickly, and they need to trust it. This project publishes playbooks as a private site and adds an agent that answers questions from them, citing the section it used.</p>
+      <p class="stack">PowerShell, .NET 10, Azure OpenAI, Azure AI Search, Bicep</p>
+      <p class="status">Reference implementation. Not deployed; sample content is fictional.</p>
+      <p class="go"><a class="btn" href="https://github.com/KaiserinDerWelt/PlaybooksWikis">PlaybooksWikis on GitHub</a></p>
+    </div>
+    <div class="how"><h4>From file to cited answer</h4>
+      <ol><li>Validate the Markdown files and scan them for secrets. Any error stops the run.</li><li>Build the site and index each page by heading.</li><li>Test the new index with 60 evaluation questions. Below the threshold, nothing is released.</li><li>Deploy to staging, run a smoke test, then swap to production.</li><li>The agent answers with a citation or refuses.</li></ol>
+    </div>
+  </article>
+  <article class="project">
+    <div>
+      <h3>Agent Justino</h3>
+      <p>The official rules for taking a dog between Mexico and the USA are hard to find and hard to read. Agent Justino explains them in plain Mexican Spanish, using only the official documents loaded into it.</p>
+      <p class="stack">React 19, TypeScript, Supabase pgvector, Ollama, Vercel</p>
+      <p class="status">Hackathon project with a live demo.</p>
+      <p class="go"><a class="btn" href="https://agent-mascota-pet-viajera-mexico-us.vercel.app/">Try Agent Justino (Spanish)</a><a class="btn" href="https://github.com/KaiserinDerWelt/Agent-MascotaPetViajera-Mexico-USA">Agent Justino on GitHub</a></p>
+    </div>
+    <div class="how"><h4>From question to answer</h4>
+      <ol><li>Split the official PDFs into chunks and store them with their embeddings.</li><li>Turn the question into an embedding and find the closest chunks.</li><li>An open language model writes the answer from those chunks only.</li><li>If the model is unavailable, show the document text instead.</li></ol>
+    </div>
+  </article>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <div class="jobs">
+    <article class="job"><p class="when"><b>2025</b>May 2025 to today</p><div><h3>Artificial Intelligence Engineer</h3><p class="where">US company, name confidential</p>
+      <ul><li>Built an MCP server that exposes external applications and business systems to AI agents as callable tools.</li><li>Designed agent workflows that route tasks to specialised agents, with tool calling and conversation memory.</li><li>Integrated LLMs through APIs, including prompt design, semantic search and knowledge-graph retrieval.</li><li>Developed an AI-supported order management solution for retail, from incoming order to dispatch, with Shopify integration, a full audit trail and idempotent processing.</li><li>Goal: less manual work and a gradual move to autonomous agent processes, starting with human approval at every critical step.</li></ul></div></article>
+    <article class="job"><p class="when"><b>2023</b>April 2023 to March 2025</p><div><h3>Software Engineer, Automation</h3><p class="where">abtis, Germany</p>
+      <ul><li>Developed incident-response automation in ServiceNow with C#, .NET, PowerShell and REST APIs, using data from Microsoft Sentinel and Defender.</li><li>Improved the automation rules with findings from triaging security alerts in the security operations centre.</li><li>Used prompt engineering with GPT-4 to assess whether automation rules were feasible before release.</li></ul></div></article>
+    <article class="job"><p class="when"><b>2020</b>April 2020 to April 2023</p><div><h3>Software Application Developer</h3><p class="where">abtis, Germany</p>
+      <ul><li>Developed custom business web applications with React, TypeScript, C# and .NET Core.</li><li>Integrated business applications into customers' Microsoft 365 environments.</li><li>Built and maintained REST APIs and deployed them on Azure.</li></ul></div></article>
+    <article class="job"><p class="when"><b>2018</b>April 2018 to April 2020</p><div><h3>SharePoint Developer</h3><p class="where">Merck KGaA, Darmstadt, Germany</p>
+      <ul><li>Developed custom web solutions with JavaScript and SharePoint Framework.</li><li>Led the design and rollout of a document management system on SharePoint Online, with automated workflows in Power Automate.</li></ul></div></article>
+    <article class="job"><p class="when"><b>2015</b>First step</p><div><h3>Web development</h3><p class="where">Start of my career in software</p></div></article>
+  </div>
+</div></section>
+
+<section class="edu"><div class="wrap two">
+  <div><h2>Education</h2><ul>
+    <li><b>Master of Engineering, Information Systems Security</b><span>Universidad Internacional de La Rioja, completed</span><span>Evaluated for Germany by the ZAB (Central Office for Foreign Education)</span></li>
+    <li><b>Bachelor of Software Engineering</b><span>Universidad Abierta y a Distancia de México</span><span>Evaluated for Germany by the ZAB (Central Office for Foreign Education)</span></li>
+    <li><b>Applied Artificial Intelligence with Llama</b><span>Centro de Formación en IA, Mexico, completed</span><span>Llama, PyTorch, WhatsApp Cloud API, RAG, fine-tuning, Llama Guard</span></li></ul></div>
+  <div><h2>Languages</h2><ul>
+    <li><b>Spanish</b><span>Native or bilingual</span></li><li><b>English</b><span>Native or bilingual</span></li><li><b>German</b><span>B1, Goethe certificate</span></li></ul></div>
+</div></section>
+
+<section id="puggita" class="adopt"><div class="wrap">
+  <img src="../assets/pug-mx.svg" width="332" height="362" alt="Illustration: pug with a halo, angel wings, a blue knitted sweater, a sombrero and a neckerchief in the colours of the Mexican flag">
+  <div class="say"><h2>Puggita is looking for a home</h2><p>Puggita is the companion I created for ChatGPT. With this link you can add her to your own ChatGPT.</p></div>
+  <div><a class="btn" href="https://chatgpt.com/s/sharepet_6b1ab658430c8191a9c5c43c3cc7bb63" target="_blank" rel="noopener">Adopt Puggita</a><p class="hint">Opens ChatGPT in a new tab.</p></div>
+</div></section>
+
+<footer id="contact" class="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <p>I am open to AI Engineer roles in Germany: on site or remote within Germany.</p>
+  <a class="big" href="https://www.linkedin.com/in/marianakdw">linkedin.com/in/marianakdw</a>
+  <ul><li><a class="btn" href="https://github.com/KaiserinDerWelt">GitHub</a></li></ul>
+</div></footer>
+<script src="../assets/slip.js"></script>
+</body>
+</html>

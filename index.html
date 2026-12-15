@@ -1,163 +1,150 @@
-<!DOCTYPE HTML>
-<html>
-
+<!DOCTYPE html>
+<html lang="de">
 <head>
-	<title>Kaiserin Der Welt | AI Software Engineer</title>
-	<meta charset="utf-8" />
-	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-	<link rel="stylesheet" href="assets/css/main.css" />
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
-	<noscript>
-		<link rel="stylesheet" href="assets/css/noscript.css" />
-	</noscript>
+<meta charset="utf-8">
+<title>Mariana De San Juan, AI Engineer</title>
+<meta name="description" content="AI Engineer und Full-Stack-Entwicklerin. KI-Agenten, MCP-Server und RAG mit React, TypeScript, Python, .NET und Azure. Deutsch, Englisch, Spanisch.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="alternate" hreflang="de" href="https://kaiserinderwelt.github.io/kaiserinderwelt.github.io-V2/">
+<link rel="alternate" hreflang="en" href="https://kaiserinderwelt.github.io/kaiserinderwelt.github.io-V2/en/">
+<link rel="alternate" hreflang="x-default" href="https://kaiserinderwelt.github.io/kaiserinderwelt.github.io-V2/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
 </head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<div class="top">
+  <header class="wrap bar">
+    <span class="role">AI Engineer und Full-Stack-Entwicklerin</span>
+    <nav aria-label="Hauptnavigation">
+      <a href="#work">Kompetenzen</a><a href="#projects">Projekte</a><a href="#experience">Erfahrung</a><a href="#contact">Kontakt</a>
+    </nav>
+    <a href="en/index.html" lang="en" hreflang="en">English</a>
+  </header>
+  <main id="main" class="wrap">
+    <h1 class="name"><span>Mariana</span> <span class="b">De San Juan</span></h1>
+    <div class="hero">
+    <div>
+      <p class="claim">Ich entwickle <span class="nb">KI-Agenten,</span> die vor dem kritischen Schritt auf Freigabe warten</p>
+      <p class="lead">Bis dahin arbeiten sie autonom: Sie lesen, prüfen und bereiten vor. Ich bin AI Engineer und Full-Stack-Entwicklerin mit über 10 Jahren Erfahrung in der Softwareentwicklung und binde Agenten an reale Geschäftssysteme an: getestet, dokumentiert und mit Audit-Trail.</p>
+      <div class="links"><a class="btn main" href="#projects">Projekte ansehen</a><a class="btn" href="https://www.linkedin.com/in/marianakdw">LinkedIn-Profil</a></div>
+    </div>
+    <div class="slip" role="group" aria-labelledby="slip-t">
+      <h2 id="slip-t">Laufzettel, Bestellung 1042</h2>
+      <p class="note">Beispiel für einen Agentenlauf. Die ersten drei Schritte laufen autonom, den vierten geben Sie frei.</p>
+      <ol>
+        <li><b>Bestellung lesen</b><span>3 Artikel, Kunde gefunden</span></li>
+        <li><b>Bestand prüfen</b><span>2 auf Lager, 1 fehlt</span></li>
+        <li><b>Nachbestellung entwerfen</b><span>20 Stück beim üblichen Lieferanten, 240 €</span></li>
+        <li class="gate"><b>Freigabe</b>
+          <div aria-live="polite">
+            <div data-when="waiting">Der Agent hat angehalten. Jetzt bestellen?
+              <div class="acts"><button class="yes" data-part="yes" type="button">Freigeben</button><button data-part="no" type="button">Ablehnen</button></div></div>
+            <span class="stamp" data-when="approved" hidden>Freigegeben</span>
+            <span class="stamp" data-when="rejected" hidden>Abgelehnt</span>
+          </div></li>
+        <li><b>Bestellen</b>
+          <div aria-live="polite">
+            <span data-when="waiting">Wartet auf Freigabe</span>
+            <span data-when="approved" hidden>Einmal gesendet und protokolliert</span>
+            <span data-when="rejected" hidden>Nichts gesendet. Entscheidung protokolliert</span>
+            <div class="acts" data-when="approved rejected" hidden><button data-part="again" type="button">Neu starten</button></div>
+          </div></li>
+      </ol>
+    </div>
+    </div>
+  </main>
+</div>
 
-<body class="is-preload">
-	<!-- Sidebar -->
-	<section id="sidebar">
-		<h1 class="archivo-black-regular spacekdw">KDW</h1>
-		<div class="inner">
-			<nav>
-				<ul>
-					<li><a href="#intro">About. Ich.</a></li>
-					<li><a href="#one">Education. Studium</a></li>
-					<li><a href="#two">Skills. Fähigkeiten</a></li>
-					<li><a href="#three">Contact. Kontaktieren Sie Mich.</a></li>
-				</ul>
-			</nav>
-		</div>
-		<div class="split style1">
-		</div>
-	</section>
-	<!-- Wrapper -->
-	<div id="wrapper">
+<section id="work"><div class="wrap">
+  <h2>Woran ich arbeite</h2>
+  <p class="intro">Zur KI kam ich über die regelbasierte Automatisierung. KI-Ergebnisse werden validiert, bevor sie eine Aktion auslösen.</p>
+  <dl class="areas">
+    <div><dt>Autonome Agenten und MCP</dt><dd>Agenten, die Aufgaben selbstständig mit Tools erledigen und bei kritischen Schritten eine Freigabe einholen, über MCP-Server an Geschäftssysteme angebunden</dd></div>
+    <div><dt>Retrieval (RAG)</dt><dd>Chunking, Embeddings und Vektorsuche, damit Antworten auf Quellen beruhen</dd></div>
+    <div><dt>Automatisierung</dt><dd>Wiederkehrende Abläufe regelbasiert über APIs automatisieren, zum Beispiel in der Incident Response</dd></div>
+    <div><dt>Full-Stack-Entwicklung</dt><dd>Webanwendungen und APIs, über die Agenten und Automatisierungen im Unternehmen nutzbar werden</dd></div>
+  </dl>
+</div></section>
 
-		<!-- Intro -->
-		<section id="intro" class="wrapper style1 fullscreen fade-up">
-			<div class="inner">
-				<div class="Chameleon-picture">
-					<img src="assets\css\images\chameleon-picture.png" alt="Chameleon" class="Chameleon-picture" />
-				</div>
-				<h2>| AI SOFTWARE ENGINEER | TECH CHAMELEON |</h2>
-				<h3 class="Validation">Education recognized in the United States by UMSCA and in Germany by the
-					Kultusministerkonferenz (ZAB).</h3>
-				<h5 class="Validation">I’m a software engineer with 8 years of experience across the DACH region and the
-					US startup scene, collaborating with teams behind Roblox, X, and Tinder. I’m open to relocation
-					anywhere in Germany or remote‑only roles in the US.</h5>
-			</div>
-		</section>
-		<!-- One -->
-		<section id="one" class="wrapper style2 spotlights">
-			<div class="content">
-				<div class="inner archivo-black-regular content-highlight">
-					<h2>Bachelor of Software Engineering</h2>
-					<p class="University">Universidad Abierta y a Distancia de Mexico.</p>
-				</div>
-			</div>
-			<div class="content">
-				<div class="inner archivo-black-regular content-highlight">
-					<h2>JavaScript Developer</h2>
-					<p class="University">Open Classrooms.</p>
-				</div>
-			</div>
-			<div class="content">
-				<div class="inner archivo-black-regular content-highlight">
-					<h2>MEng in Information Security</h2>
-					<p class="University">Universidad Internacional de la Rioja.</p>
-				</div>
-				<BR></BR>
-			</div>
-		</section>
-		<section id="two" class="wrapper style3 fade-up">
-			<div>
-				<h2 class="content-highlight">KEY QUALIFICATIONS</h2>
-				<h3 class="Validation">A Tech Chameleon by Nature, But at My Core a Software Engineer — now Amplified by
-					AI.</h3>
-				<p class="skills-content"></p>
-				<div class="features">
-					<section>
-						<div class="SkillDescription">
-							<div class="FrontEndStack">
-								<img src="assets/css/images/claude-color.png" alt="Claude" class="SkillIcon" />
-								<img src="assets/css/images/terminal.png" alt="Ubuntu" class="SkillIcon" />
-								<img src="assets/css/images/ai.png" alt="AI" class="SkillIcon" />
-							</div>
-							<h3>Agent Based Development</h3>
-						</div>
-					</section>
-					<section>
-						<div class="SkillDescription">
-							<div class="FrontEndStack">
-								<img src="assets/css/images/html.png" alt="HTML5" class="SkillIcon" />
-								<img src="assets/css/images/js.png" alt="JavaScript" class="SkillIcon" />
-								<img src="assets/css/images/physics.png" alt="React" class="SkillIcon" />
-							</div>
-							<h3>Front End Development</h3>
-						</div>
-					</section>
-					<section>
-						<div class="SkillDescription">
-							<div class="FrontEndStack">
-								<img src="assets/css/images/net.png" alt="Dotnet" class="SkillIcon" />
-								<img src="assets/css/images/csharp.png" alt="Csharp" class="SkillIcon" />
-							</div>
-							<h3>Back End Development</h3>
-						</div>
-					</section>
-					<section>
-						<div class="SkillDescription">
-							<img src="assets/css/images/scrum.png" alt="SCRUM" class="SkillIcon" />
-							<h3>Agile Methodology SCRUM</h3>
-						</div>
-					</section>
-					<section>
-						<div class="SkillDescription">
-							<img src="assets/css/images/azure.png" alt="Azure" class="SkillIcon" />
-							<h3>Azure Cloud</h3>
-						</div>
-					</section>
-					<section>
-						<div class="SkillDescription">
-							<img src="assets/css/images/google.png" alt="Languages" class="SkillIcon" />
-							<h3>Languages: English, Spanish, German</h3>
-						</div>
-					</section>
-					<section>
-						<div class="SkillDescription">
-							<img src="assets/css/images/social.png" alt="VersionControl" class="SkillIcon" />
-							<h3>Version Control</h3>
-						</div>
-					</section>
-					<section>
-						<div class="SkillDescription">
-							<img src="assets/css/images/passport.png" alt="Visa" class="SkillIcon" />
-							<h3>Blue Card Work Permit Candidate</h3>
-						</div>
-					</section>
-				</div>
-			</div>
-			<br></br>
-		</section>
-		<!-- Three -->
-		<section id="three" class="wrapper style1">
-			<div class="dark-text">
-				<h2 class="content-highlight Universidad">Find me on X: <a href="">@KaiserinDrWelt</a></h2>
-			</div>
-			<br>
-		</section>
-	</div>
-	<!-- Footer -->
-	<!-- Scripts -->
-	<script src="assets/js/jquery.min.js"></script>
-	<script src="assets/js/jquery.scrollex.min.js"></script>
-	<script src="assets/js/jquery.scrolly.min.js"></script>
-	<script src="assets/js/browser.min.js"></script>
-	<script src="assets/js/breakpoints.min.js"></script>
-	<script src="assets/js/util.js"></script>
-	<script src="assets/js/main.js"></script>
+<section id="tools" class="tools"><div class="wrap">
+  <h2>Meine Werkzeuge</h2>
+  <p class="intro">Schwerpunkt ist das offene KI-Ökosystem von Meta: Llama und PyTorch, mit WhatsApp als Kanal und Schutzmodellen, die Ein- und Ausgaben prüfen.</p>
+  <dl class="stacklist">
+    <div><dt>Modelle</dt><dd><ul><li>Llama</li><li>PyTorch</li><li>Llama Stack</li><li>Ollama</li><li>Azure OpenAI</li><li>Fine-Tuning</li></ul></dd></div>
+    <div><dt>Agenten</dt><dd><ul><li>MCP</li><li>Function Calling</li><li>Prompt Engineering</li><li>WhatsApp Cloud API</li></ul></dd></div>
+    <div><dt>KI-Sicherheit</dt><dd><ul><li>Llama Guard</li><li>Prompt Guard</li></ul></dd></div>
+    <div><dt>RAG und Daten</dt><dd><ul><li>Supabase</li><li>pgvector</li><li>Azure AI Search</li><li>SQL Server</li></ul></dd></div>
+    <div><dt>Automatisierung</dt><dd><ul><li>ServiceNow</li><li>Power Automate</li><li>PowerShell</li></ul></dd></div>
+    <div><dt>Entwicklung</dt><dd><ul><li>Python</li><li>TypeScript</li><li>React</li><li>C#</li><li>.NET</li><li>Azure</li></ul></dd></div>
+    <div><dt>Entwickeln mit KI</dt><dd><ul><li>Claude</li><li>OpenAI Codex</li></ul></dd></div>
+  </dl>
+</div></section>
 
+<section id="projects" class="projects"><div class="wrap">
+  <h2>Projekte zum Nachprüfen</h2>
+  <article class="project">
+    <div>
+      <h3>PlaybooksWikis</h3>
+      <p>Im SOC muss das richtige Incident-Playbook schnell gefunden werden und verlässlich sein. Dieses Projekt veröffentlicht Playbooks als private Website und ergänzt einen Agenten, der Fragen dazu beantwortet und den verwendeten Abschnitt zitiert.</p>
+      <p class="stack">PowerShell, .NET 10, Azure OpenAI, Azure AI Search, Bicep</p>
+      <p class="status">Referenzimplementierung. Nicht bereitgestellt, Beispielinhalte sind fiktiv.</p>
+      <p class="go"><a class="btn" href="https://github.com/KaiserinDerWelt/PlaybooksWikis/blob/main/README.de.md">PlaybooksWikis auf GitHub</a></p>
+    </div>
+    <div class="how"><h4>Von der Datei zur zitierten Antwort</h4>
+      <ol><li>Markdown-Dateien validieren und auf Geheimnisse prüfen. Jeder Fehler stoppt den Lauf.</li><li>Website bauen und jede Seite nach Überschriften indexieren.</li><li>Den neuen Index mit 60 Evaluierungsfragen testen. Unter dem Schwellenwert wird nichts veröffentlicht.</li><li>Auf Staging bereitstellen, Smoke-Test ausführen, dann auf Produktion umschalten.</li><li>Der Agent antwortet mit Quellenangabe oder lehnt ab.</li></ol>
+    </div>
+  </article>
+  <article class="project">
+    <div>
+      <h3>Agent Justino</h3>
+      <p>Die offiziellen Regeln für Reisen mit Hund zwischen Mexiko und den USA sind schwer zu finden und schwer zu verstehen. Agent Justino erklärt sie in einfachem mexikanischem Spanisch und nutzt dafür nur die hinterlegten offiziellen Dokumente.</p>
+      <p class="stack">React 19, TypeScript, Supabase pgvector, Ollama, Vercel</p>
+      <p class="status">Hackathon-Projekt mit Live-Demo.</p>
+      <p class="go"><a class="btn" href="https://agent-mascota-pet-viajera-mexico-us.vercel.app/">Agent Justino ausprobieren (Spanisch)</a><a class="btn" href="https://github.com/KaiserinDerWelt/Agent-MascotaPetViajera-Mexico-USA">Agent Justino auf GitHub</a></p>
+    </div>
+    <div class="how"><h4>Von der Frage zur Antwort</h4>
+      <ol><li>Die offiziellen PDFs in Abschnitte teilen und mit ihren Embeddings speichern.</li><li>Die Frage in ein Embedding umwandeln und die ähnlichsten Abschnitte finden.</li><li>Ein offenes Sprachmodell formuliert die Antwort nur aus diesen Abschnitten.</li><li>Ist das Modell nicht verfügbar, wird stattdessen der Dokumenttext angezeigt.</li></ol>
+    </div>
+  </article>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <h2>Berufserfahrung</h2>
+  <div class="jobs">
+    <article class="job"><p class="when"><b>2025</b>Mai 2025 bis heute</p><div><h3>Artificial Intelligence Engineer</h3><p class="where">US-Unternehmen, Name vertraulich</p>
+      <ul><li>Entwicklung eines MCP-Servers, der externe Anwendungen und Geschäftssysteme als aufrufbare Tools für KI-Agenten bereitstellt.</li><li>Konzeption von Agenten-Workflows mit Routing an spezialisierte Agenten, Tool Calling und Konversationsgedächtnis.</li><li>Integration von LLMs über APIs, einschließlich Prompt-Design, semantischer Suche und Knowledge-Graph-Retrieval.</li><li>Entwicklung einer KI-gestützten Order-Management-Lösung für den Handel, vom Bestelleingang bis zum Warenausgang, mit Shopify-Integration, lückenlosem Audit-Trail und idempotenter Verarbeitung.</li><li>Ziel: weniger manuelle Arbeit und ein schrittweiser Übergang zu autonomen Agentenprozessen, beginnend mit menschlicher Freigabe bei jedem kritischen Schritt.</li></ul></div></article>
+    <article class="job"><p class="when"><b>2023</b>April 2023 bis März 2025</p><div><h3>Software Engineer, Automatisierung</h3><p class="where">abtis, Deutschland</p>
+      <ul><li>Entwicklung von Automatisierungen für die Incident Response in ServiceNow mit C#, .NET, PowerShell und REST-APIs auf Basis von Daten aus Microsoft Sentinel und Defender.</li><li>Verbesserung der Automatisierungsregeln mit Erkenntnissen aus der Triage von Sicherheitsmeldungen im SOC.</li><li>Prompt Engineering mit GPT-4, um die Umsetzbarkeit von Automatisierungsregeln vor der Freigabe zu bewerten.</li></ul></div></article>
+    <article class="job"><p class="when"><b>2020</b>April 2020 bis April 2023</p><div><h3>Software Application Developer</h3><p class="where">abtis, Deutschland</p>
+      <ul><li>Entwicklung individueller Business-Webanwendungen mit React, TypeScript, C# und .NET Core.</li><li>Integration von Geschäftsanwendungen in die Microsoft-365-Umgebungen der Kunden.</li><li>Entwicklung und Wartung von REST-APIs sowie deren Bereitstellung auf Azure.</li></ul></div></article>
+    <article class="job"><p class="when"><b>2018</b>April 2018 bis April 2020</p><div><h3>SharePoint Developer</h3><p class="where">Merck KGaA, Darmstadt, Deutschland</p>
+      <ul><li>Entwicklung individueller Weblösungen mit JavaScript und SharePoint Framework.</li><li>Leitung der Konzeption und Einführung eines Dokumentenmanagementsystems auf SharePoint Online mit automatisierten Workflows in Power Automate.</li></ul></div></article>
+    <article class="job"><p class="when"><b>2015</b>Einstieg</p><div><h3>Webentwicklung</h3><p class="where">Beginn meiner Laufbahn in der Softwareentwicklung</p></div></article>
+  </div>
+</div></section>
+
+<section class="edu"><div class="wrap two">
+  <div><h2>Ausbildung</h2><ul>
+    <li><b>Master of Engineering, Information Systems Security</b><span>Universidad Internacional de La Rioja, abgeschlossen</span><span>Mit Bewertung der Zentralstelle für ausländisches Bildungswesen (ZAB)</span></li>
+    <li><b>Bachelor of Software Engineering</b><span>Universidad Abierta y a Distancia de México</span><span>Mit Bewertung der Zentralstelle für ausländisches Bildungswesen (ZAB)</span></li>
+    <li><b>Angewandte Künstliche Intelligenz mit Llama</b><span>Centro de Formación en IA, Mexiko, abgeschlossen</span><span>Llama, PyTorch, WhatsApp Cloud API, RAG, Fine-Tuning, Llama Guard</span></li></ul></div>
+  <div><h2>Sprachen</h2><ul>
+    <li><b>Spanisch</b><span>Muttersprachlich oder bilingual</span></li><li><b>Englisch</b><span>Muttersprachlich oder bilingual</span></li><li><b>Deutsch</b><span>B1, Goethe-Zertifikat</span></li></ul></div>
+</div></section>
+
+<section id="puggita" class="adopt"><div class="wrap">
+  <img src="assets/pug-de.svg" width="332" height="348" alt="Illustration: Mops mit Heiligenschein, Engelsflügeln, blauem Strickpullover, grünem Filzhut und schwarz-rot-goldenem Halstuch">
+  <div class="say"><h2>Puggita sucht ein Zuhause</h2><p>Puggita ist mein selbst erstellter Begleiter für ChatGPT. Über diesen Link können Sie sie in Ihr eigenes ChatGPT übernehmen.</p></div>
+  <div><a class="btn" href="https://chatgpt.com/s/sharepet_6b1ab658430c8191a9c5c43c3cc7bb63" target="_blank" rel="noopener">Puggita adoptieren</a><p class="hint">Öffnet ChatGPT in einem neuen Tab.</p></div>
+</div></section>
+
+<footer id="contact" class="contact"><div class="wrap">
+  <h2>Kontakt</h2>
+  <p>Ich bin offen für Positionen als AI Engineer in Deutschland: vor Ort oder remote innerhalb Deutschlands.</p>
+  <a class="big" href="https://www.linkedin.com/in/marianakdw">linkedin.com/in/marianakdw</a>
+  <ul><li><a class="btn" href="https://github.com/KaiserinDerWelt">GitHub</a></li></ul>
+</div></footer>
+<script src="assets/slip.js"></script>
 </body>
-
 </html>

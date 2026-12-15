@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-26 -50 332 362">
+  <!-- wings -->
+  <defs><g id="w" fill="#fff" stroke="#8ba6c2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M92 292C58 300 22 296 6 276c12 2 20 0 26-4C8 268-12 252-18 230c12 6 22 7 30 5-20-12-32-32-32-54 10 10 20 14 29 14-8-12-12-26-10-40 14 22 38 34 60 44 22 10 34 30 33 93z"/>
+    <path d="M32 272c14-2 26-8 34-16M12 235c16 0 30-4 42-12M9 195c12 4 24 4 36 0" fill="none"/></g></defs>
+  <use href="#w"/><use href="#w" transform="matrix(-1 0 0 1 280 0)"/>
+  <!-- knitted sweater -->
+  <path d="M56 312c0-74 22-112 84-112s84 38 84 112z" fill="#1f4fbf"/>
+  <path d="M84 312c-2-30 2-54 12-70M196 312c2-30-2-54-12-70M112 312v-34M140 312v-18M168 312v-34" fill="none" stroke="#173d98" stroke-width="4" stroke-linecap="round"/>
+  <g transform="translate(0 20)">
+  <!-- neckerchief: Mexican flag, emblem simplified -->
+  <clipPath id="k"><path d="M66 200q74 36 148 0l-6 24q-30 14-68 62-38-48-68-62z"/></clipPath>
+  <g clip-path="url(#k)"><path d="M50 190h66v100H50z" fill="#006847"/><path d="M116 190h48v100h-48z" fill="#fff"/><path d="M164 190h66v100h-66z" fill="#ce1126"/></g>
+  <g transform="translate(140 239)"><path d="M0-3C-4-13-13-15-19-12c1 4 3 6 6 7-2 1-3 1-5 1 2 4 6 5 9 5-1 1-2 2-4 2 4 3 8 2 11 0l-2 6h8l-2-6c3 2 7 3 11 0-2 0-3-1-4-2 3 0 7-1 9-5-2 0-3 0-5-1 3-1 5-3 6-7-6-3-15-1-19 9z" fill="#7d4e22"/><path d="M-3-4c-1-6 0-10 4-11 3-1 5 1 5 3l4 2-5 1c-1 2-1 3-2 5z" fill="#7d4e22"/><path d="M-15 8q4 10 15 10T15 8" fill="none" stroke="#006847" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 4"/></g>
+  </g>
+  <!-- sweater collar -->
+  <path d="M72 188h136l6 22c-12 20-38 28-74 28s-62-8-74-28z" fill="#2a60db"/>
+  <path d="M82 208l3 14M100 216l2 13M120 221l1 13M140 222v14M160 221l-1 13M180 216l-2 13M198 208l-3 14" stroke="#173d98" stroke-width="4" stroke-linecap="round"/>
+  <!-- head -->
+  <path d="M140 72c54 0 84 28 84 74 0 44-36 72-84 72s-84-28-84-72c0-46 30-74 84-74z" fill="#e6bf8b"/>
+  <!-- ears -->
+  <path d="M72 88c-24 4-40 26-38 58 1 12 10 14 17 5 12-16 24-32 36-44z" fill="#2b2529"/>
+  <path d="M208 88c24 4 40 26 38 58-1 12-10 14-17 5-12-16-24-32-36-44z" fill="#2b2529"/>
+  <!-- eye patches and muzzle -->
+  <ellipse cx="97" cy="143" rx="27" ry="25" fill="#5b4640"/><ellipse cx="183" cy="143" rx="27" ry="25" fill="#5b4640"/>
+  <path d="M140 138c15 0 24 8 32 18 12 5 21 14 21 27 0 20-24 29-53 29s-53-9-53-29c0-13 9-22 21-27 8-10 17-18 32-18z" fill="#2b2529"/>
+  <!-- forehead wrinkles -->
+  <g fill="none" stroke="#a97c4c" stroke-width="4" stroke-linecap="round"><path d="M116 113q24 13 48 0"/><path d="M124 126q16 8 32 0"/><path d="M78 178q-6 10 2 20M202 178q6 10-2 20"/></g>
+  <!-- eyes -->
+  <circle cx="98" cy="144" r="17" fill="#120f14"/><circle cx="182" cy="144" r="17" fill="#120f14"/>
+  <path d="M84 154a17 17 0 0 0 28 0 24 24 0 0 1-28 0zM168 154a17 17 0 0 0 28 0 24 24 0 0 1-28 0z" fill="#fff"/>
+  <g fill="#fff"><circle cx="104" cy="137" r="5.5"/><circle cx="188" cy="137" r="5.5"/></g>
+  <!-- nose, mouth, tongue -->
+  <path d="M128 190h24v10a12 12 0 0 1-24 0z" fill="#e58497"/>
+  <path d="M140 170v14m0 0c-7 10-22 11-31 3m31-3c7 10 22 11 31 3" fill="none" stroke="#85706c" stroke-width="4" stroke-linecap="round"/>
+  <path d="M125 158q15-8 30 0c3 8-7 14-15 14s-18-6-15-14z" fill="#0c0a0d"/><path d="M132 160q8-3 14 0" fill="none" stroke="#7d6d70" stroke-width="3" stroke-linecap="round"/>
+  <!-- sombrero -->
+  <path d="M92 90c4-30 16-74 34-82 9-4 19-4 28 0 18 8 30 52 34 82z" fill="#b01842"/>
+  <path d="M100 56q10-9 20 0t20 0 20 0 20 0" fill="none" stroke="#f6c93a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M91 74q49 16 98 0l3 18q-52 18-104 0z" fill="#f6c93a"/>
+  <path d="M95 86l9-7 9 10 9-8 9 9 9-8 9 8 9-9 9 8 9-10 9 7" fill="none" stroke="#006847" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M8 66c-6 34 52 52 132 52s138-18 132-52c-2-8-12-8-18-2-22 22-62 32-114 32S48 86 26 64c-6-6-16-6-18 2z" fill="#b01842"/>
+  <path d="M16 74c12 22 62 34 124 34s112-12 124-34" fill="none" stroke="#f6c93a" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 11"/>
+  <path d="M10 68c-4 30 54 48 130 48s134-18 130-48" fill="none" stroke="#fff" stroke-width="3"/>
+  <!-- halo -->
+  <g fill="none" transform="translate(0 -14)"><ellipse cx="140" cy="-10" rx="56" ry="15" stroke="#9a6f0c" stroke-width="12"/><ellipse cx="140" cy="-10" rx="56" ry="15" stroke="#f6c93a" stroke-width="8"/><path d="M92-14q14-9 38-10" stroke="#fff3c4" stroke-width="3" stroke-linecap="round"/></g>
+</svg>
