@@ -17,7 +17,7 @@
   <header class="wrap bar">
     <span class="role">AI Engineer und Full-Stack-Entwicklerin</span>
     <nav aria-label="Hauptnavigation">
-      <a href="#work">Kompetenzen</a><a href="#experience">Erfahrung</a><a href="#contact">Kontakt</a>
+      <a href="#work">Kompetenzen</a><a href="#projects">Projekte</a><a href="#experience">Erfahrung</a><a href="#contact">Kontakt</a>
     </nav>
     <a href="en/index.html" lang="en" hreflang="en">English</a>
   </header>
@@ -27,7 +27,7 @@
     <div>
       <p class="claim">Ich entwickle <span class="nb">KI-Agenten,</span> die vor dem kritischen Schritt auf Freigabe warten</p>
       <p class="lead">Bis dahin arbeiten sie autonom: Sie lesen, prüfen und bereiten vor. Ich bin AI Engineer und Full-Stack-Entwicklerin mit über 10 Jahren Erfahrung in der Softwareentwicklung und binde Agenten an reale Geschäftssysteme an: getestet, dokumentiert und mit Audit-Trail.</p>
-      <div class="links"><a class="btn" href="https://www.linkedin.com/in/marianakdw">LinkedIn-Profil</a></div>
+      <div class="links"><a class="btn main" href="#projects">Projekte ansehen</a><a class="btn" href="https://www.linkedin.com/in/marianakdw">LinkedIn-Profil</a></div>
     </div>
     <div class="slip" role="group" aria-labelledby="slip-t">
       <h2 id="slip-t">Laufzettel, Bestellung 1042</h2>
@@ -79,6 +79,34 @@
     <div><dt>Entwicklung</dt><dd><ul><li>Python</li><li>TypeScript</li><li>React</li><li>C#</li><li>.NET</li><li>Azure</li></ul></dd></div>
     <div><dt>Entwickeln mit KI</dt><dd><ul><li>Claude</li><li>OpenAI Codex</li></ul></dd></div>
   </dl>
+</div></section>
+
+<section id="projects" class="projects"><div class="wrap">
+  <h2>Projekte zum Nachprüfen</h2>
+  <article class="project">
+    <div>
+      <h3>PlaybooksWikis</h3>
+      <p>Im SOC muss das richtige Incident-Playbook schnell gefunden werden und verlässlich sein. Dieses Projekt veröffentlicht Playbooks als private Website und ergänzt einen Agenten, der Fragen dazu beantwortet und den verwendeten Abschnitt zitiert.</p>
+      <p class="stack">PowerShell, .NET 10, Azure OpenAI, Azure AI Search, Bicep</p>
+      <p class="status">Referenzimplementierung. Nicht bereitgestellt, Beispielinhalte sind fiktiv.</p>
+      <p class="go"><a class="btn" href="https://github.com/KaiserinDerWelt/PlaybooksWikis/blob/main/README.de.md">PlaybooksWikis auf GitHub</a></p>
+    </div>
+    <div class="how"><h4>Von der Datei zur zitierten Antwort</h4>
+      <ol><li>Markdown-Dateien validieren und auf Geheimnisse prüfen. Jeder Fehler stoppt den Lauf.</li><li>Website bauen und jede Seite nach Überschriften indexieren.</li><li>Den neuen Index mit 60 Evaluierungsfragen testen. Unter dem Schwellenwert wird nichts veröffentlicht.</li><li>Auf Staging bereitstellen, Smoke-Test ausführen, dann auf Produktion umschalten.</li><li>Der Agent antwortet mit Quellenangabe oder lehnt ab.</li></ol>
+    </div>
+  </article>
+  <article class="project">
+    <div>
+      <h3>Agent Justino</h3>
+      <p>Die offiziellen Regeln für Reisen mit Hund zwischen Mexiko und den USA sind schwer zu finden und schwer zu verstehen. Agent Justino erklärt sie in einfachem mexikanischem Spanisch und nutzt dafür nur die hinterlegten offiziellen Dokumente.</p>
+      <p class="stack">React 19, TypeScript, Supabase pgvector, Ollama, Vercel</p>
+      <p class="status">Hackathon-Projekt mit Live-Demo.</p>
+      <p class="go"><a class="btn" href="https://agent-mascota-pet-viajera-mexico-us.vercel.app/">Agent Justino ausprobieren (Spanisch)</a><a class="btn" href="https://github.com/KaiserinDerWelt/Agent-MascotaPetViajera-Mexico-USA">Agent Justino auf GitHub</a></p>
+    </div>
+    <div class="how"><h4>Von der Frage zur Antwort</h4>
+      <ol><li>Die offiziellen PDFs in Abschnitte teilen und mit ihren Embeddings speichern.</li><li>Die Frage in ein Embedding umwandeln und die ähnlichsten Abschnitte finden.</li><li>Ein offenes Sprachmodell formuliert die Antwort nur aus diesen Abschnitten.</li><li>Ist das Modell nicht verfügbar, wird stattdessen der Dokumenttext angezeigt.</li></ol>
+    </div>
+  </article>
 </div></section>
 
 <section id="experience"><div class="wrap">

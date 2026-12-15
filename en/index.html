@@ -17,7 +17,7 @@
   <header class="wrap bar">
     <span class="role">AI Engineer and full-stack developer</span>
     <nav aria-label="Main">
-      <a href="#work">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+      <a href="#work">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
     </nav>
     <a href="../index.html" lang="de" hreflang="de">Deutsch</a>
   </header>
@@ -27,7 +27,7 @@
     <div>
       <p class="claim">I build AI agents that wait for approval before the critical step</p>
       <p class="lead">Until then, they work autonomously: they read, check and prepare. I am an AI Engineer and full-stack developer with more than 10 years in software development. I connect agents to real business systems, with tests, documentation and an audit trail.</p>
-      <div class="links"><a class="btn" href="https://www.linkedin.com/in/marianakdw">LinkedIn profile</a></div>
+      <div class="links"><a class="btn main" href="#projects">See projects</a><a class="btn" href="https://www.linkedin.com/in/marianakdw">LinkedIn profile</a></div>
     </div>
     <div class="slip" role="group" aria-labelledby="slip-t">
       <h2 id="slip-t">Routing slip, order 1042</h2>
@@ -79,6 +79,34 @@
     <div><dt>Development</dt><dd><ul><li>Python</li><li>TypeScript</li><li>React</li><li>C#</li><li>.NET</li><li>Azure</li></ul></dd></div>
     <div><dt>Coding with AI</dt><dd><ul><li>Claude</li><li>OpenAI Codex</li></ul></dd></div>
   </dl>
+</div></section>
+
+<section id="projects" class="projects"><div class="wrap">
+  <h2>Projects you can inspect</h2>
+  <article class="project">
+    <div>
+      <h3>PlaybooksWikis</h3>
+      <p>Security analysts need the right incident playbook quickly, and they need to trust it. This project publishes playbooks as a private site and adds an agent that answers questions from them, citing the section it used.</p>
+      <p class="stack">PowerShell, .NET 10, Azure OpenAI, Azure AI Search, Bicep</p>
+      <p class="status">Reference implementation. Not deployed; sample content is fictional.</p>
+      <p class="go"><a class="btn" href="https://github.com/KaiserinDerWelt/PlaybooksWikis">PlaybooksWikis on GitHub</a></p>
+    </div>
+    <div class="how"><h4>From file to cited answer</h4>
+      <ol><li>Validate the Markdown files and scan them for secrets. Any error stops the run.</li><li>Build the site and index each page by heading.</li><li>Test the new index with 60 evaluation questions. Below the threshold, nothing is released.</li><li>Deploy to staging, run a smoke test, then swap to production.</li><li>The agent answers with a citation or refuses.</li></ol>
+    </div>
+  </article>
+  <article class="project">
+    <div>
+      <h3>Agent Justino</h3>
+      <p>The official rules for taking a dog between Mexico and the USA are hard to find and hard to read. Agent Justino explains them in plain Mexican Spanish, using only the official documents loaded into it.</p>
+      <p class="stack">React 19, TypeScript, Supabase pgvector, Ollama, Vercel</p>
+      <p class="status">Hackathon project with a live demo.</p>
+      <p class="go"><a class="btn" href="https://agent-mascota-pet-viajera-mexico-us.vercel.app/">Try Agent Justino (Spanish)</a><a class="btn" href="https://github.com/KaiserinDerWelt/Agent-MascotaPetViajera-Mexico-USA">Agent Justino on GitHub</a></p>
+    </div>
+    <div class="how"><h4>From question to answer</h4>
+      <ol><li>Split the official PDFs into chunks and store them with their embeddings.</li><li>Turn the question into an embedding and find the closest chunks.</li><li>An open language model writes the answer from those chunks only.</li><li>If the model is unavailable, show the document text instead.</li></ol>
+    </div>
+  </article>
 </div></section>
 
 <section id="experience"><div class="wrap">
