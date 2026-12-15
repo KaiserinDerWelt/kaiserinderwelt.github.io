@@ -1,0 +1,139 @@
+/* Big Shoulders: industrial sign lettering, headlines only. Hanken Grotesk: text. */
+@font-face{font-family:"Big Shoulders";font-weight:100 900;font-display:swap;src:url(fonts/big-shoulders.woff2) format("woff2")}
+@font-face{font-family:"Hanken Grotesk";font-weight:100 900;font-display:swap;src:url(fonts/hanken-grotesk.woff2) format("woff2")}
+
+:root{
+  --purple:#560a3d;    /* imperial purple: hero and contact */
+  --ink:#2b041d;       /* text */
+  --blue:#bddcf6;      /* powder blue: name, projects, Puggita, actions */
+  --stamp:#c4190a;     /* decisions only */
+  --soft:#6f4560;
+  --line:#d9c3cf;
+  --display:"Big Shoulders",Impact,"Arial Narrow",sans-serif;
+  --text:"Hanken Grotesk",Arial,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.55 var(--text);overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd{margin:0}
+h1,h2,h3,.claim,.areas dt,.stacklist ul,.job .when b,.stamp,.big{font-family:var(--display);font-weight:900;letter-spacing:0}
+h2{font-size:clamp(3rem,9vw,7.6rem);line-height:.95}
+h3{font-size:2rem;line-height:1.02}
+ul,ol{padding-left:1.15em}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:2px}
+:focus-visible{outline:4px solid var(--purple);outline-offset:3px}
+.wrap{width:min(1320px,100% - clamp(32px,6vw,96px));margin-inline:auto;container-type:inline-size}
+.skip{position:absolute;left:-999px;background:#fff;color:var(--ink);padding:10px 16px;z-index:1}
+.skip:focus{left:20px;top:10px}
+.nb{white-space:nowrap}
+[hidden]{display:none!important}
+
+/* Hero */
+.top{background:var(--purple);color:#fff}
+.top :focus-visible,.contact :focus-visible{outline-color:var(--blue)}
+.bar{display:flex;flex-wrap:wrap;gap:0 26px;align-items:center;padding-block:14px;font-weight:600}
+.bar .role{margin-right:auto}
+.bar nav{display:flex;flex-wrap:wrap;gap:0 22px}
+.bar a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+.bar a:hover{text-decoration:underline}
+.name{color:var(--blue);font-size:11.45cqw;line-height:.8;white-space:nowrap;padding-block:.12em .16em;margin-left:-.03em}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px 72px;align-items:start;padding-block:36px 88px}
+.claim{font-size:clamp(2.3rem,4.5vw,4.1rem);line-height:1.05;text-wrap:balance}
+.lead{font-size:1.15rem;margin-top:22px;max-width:34em}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;min-height:56px;padding:0 26px;border:3px solid currentColor;font-weight:800;font-size:1.05rem;text-decoration:none}
+.btn.main{background:var(--blue);border-color:var(--blue);color:var(--ink)}
+.btn:hover{background:#fff;border-color:#fff;color:var(--ink)}
+
+/* Routing slip */
+.slip{background:#fff;color:var(--ink);padding:28px 30px 24px}
+.slip h2{font-size:2.3rem;line-height:1}
+.slip .note{margin-top:6px}
+.slip ol{list-style:none;padding:0;margin-top:16px;border-top:5px solid var(--ink)}
+.slip li{display:grid;grid-template-columns:8.6em minmax(0,1fr);gap:2px 16px;padding:11px 0;border-bottom:1px solid var(--line)}
+.slip li b{font-weight:800}
+.slip .gate{min-height:136px;align-content:start}
+.slip .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.slip button{font:800 1rem var(--text);min-height:48px;padding:0 20px;border:3px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;border-radius:0}
+.slip button.yes{background:var(--ink);color:#fff}
+.slip button:hover{background:var(--purple);border-color:var(--purple);color:#fff}
+.stamp{display:inline-block;margin:10px 0 4px 4px;padding:6px 14px;border:6px solid var(--stamp);color:var(--stamp);font-weight:900;font-size:clamp(2.2rem,3.4vw,3rem);line-height:1;transform:rotate(-6deg);animation:hit .22s cubic-bezier(.2,.9,.3,1)}
+@keyframes hit{from{transform:rotate(-2deg) scale(1.8);opacity:0}}
+
+/* Sections */
+section{padding-block:clamp(64px,9vw,128px)}
+.intro{font-size:1.25rem;line-height:1.45;max-width:34em;margin-top:24px}
+.areas{margin-top:clamp(36px,5vw,64px);border-top:8px solid var(--ink)}
+.areas>div{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:8px 56px;padding:26px 0 28px;border-bottom:2px solid var(--ink)}
+.areas dt{font-weight:900;font-size:clamp(2.2rem,4.7vw,4.1rem);line-height:1}
+
+/* Tools: names set large, because they are the content */
+.tools{background:var(--purple);color:#fff}
+.stacklist{margin-top:clamp(36px,5vw,64px);border-top:8px solid var(--blue)}
+.stacklist>div{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:8px 40px;align-items:baseline;padding:20px 0 22px;border-bottom:2px solid #8a4a72}
+.stacklist dt{font-weight:700;font-size:1.15rem}
+.stacklist ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px 1.1em;font-size:clamp(1.8rem,3.4vw,2.9rem);line-height:1.02;color:var(--blue)}
+
+.projects{background:var(--blue)}
+.project{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 72px;margin-top:clamp(40px,5vw,64px);padding-top:28px;border-top:8px solid var(--ink)}
+.project h3{font-size:clamp(2.6rem,5.6vw,4.8rem);line-height:.9}
+.project p{margin-top:16px;max-width:36em}
+.project .stack{font-weight:700}
+.project .status{font-weight:800}
+.project .go{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.project .btn{border-color:var(--ink);background:var(--ink);color:#fff;font-size:1rem;min-height:50px;padding:0 20px}
+.project .btn:hover{background:#fff;border-color:#fff;color:var(--ink)}
+.how h4{font-weight:800;font-size:1.25rem}
+.how ol{margin-top:10px;padding-left:1.7em}
+.how li{padding:8px 0 8px 6px}
+.how li::marker{font-weight:900;font-size:1.2em}
+
+.jobs{margin-top:clamp(36px,5vw,64px);border-top:8px solid var(--ink)}
+.job{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:14px 56px;padding:30px 0 34px;border-bottom:2px solid var(--ink)}
+.job .when{font-weight:600;color:var(--soft)}
+.job .when b{display:block;font-weight:900;font-size:clamp(3.8rem,8.6vw,7.4rem);line-height:.78;color:var(--purple);margin-bottom:12px}
+.job .where{color:var(--soft);font-weight:600;margin-top:4px}
+.job ul{margin-top:14px;max-width:42em}
+.job li+li{margin-top:8px}
+
+.edu{padding-top:0}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px 72px}
+.two h2{font-size:clamp(2.6rem,5.4vw,4.6rem)}
+.two ul{list-style:none;padding:0;margin-top:26px;border-top:8px solid var(--ink)}
+.two li{padding:15px 0;border-bottom:1px solid var(--line)}
+.two li span{display:block;color:var(--soft)}
+.two b{font-weight:800;font-size:1.1rem}
+
+/* Puggita adoption link */
+.adopt{background:var(--blue);padding-block:40px 0}
+.adopt .wrap{display:flex;flex-wrap:wrap;gap:24px 48px;align-items:center}
+.adopt img{display:block;width:280px;height:auto;align-self:end}
+.adopt .say{flex:1 1 300px}
+.adopt h2{text-wrap:balance;line-height:1.1;font-size:clamp(2.6rem,5vw,4.2rem)}
+.adopt p{margin-top:12px;max-width:34em}
+.adopt .btn{border-color:var(--ink);background:var(--ink);color:#fff}
+.adopt .btn:hover{background:var(--purple);border-color:var(--purple);color:#fff}
+.adopt .hint{font-size:.95rem;margin-top:8px}
+
+.contact{background:var(--purple);color:#fff;padding-block:clamp(56px,8vw,104px)}
+.contact h2{font-size:clamp(2.3rem,4.5vw,4.1rem)}
+.contact p{margin-top:12px;font-size:1.2rem;max-width:36em}
+.big{display:block;color:var(--blue);font-weight:900;font-size:8.15cqw;line-height:1;white-space:nowrap;text-decoration:none;margin:clamp(28px,4vw,52px) 0 clamp(20px,3vw,36px);padding-block:8px}
+.big:hover{color:#fff}
+.contact ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:12px}
+
+@media(max-width:860px){
+  .hero,.project,.two,.job,.areas>div,.stacklist>div{grid-template-columns:minmax(0,1fr)}
+  .hero{gap:40px;padding-block:26px 56px}
+  .edu{padding-top:0}
+  .adopt img{order:3;margin-inline:auto}
+}
+@media(max-width:560px){
+  .bar .role{flex-basis:100%}
+  .name{font-size:19.9cqw}
+  .name span{display:block}
+  .slip{padding:22px 18px}
+  .slip li{grid-template-columns:minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.stamp{animation:none}}
