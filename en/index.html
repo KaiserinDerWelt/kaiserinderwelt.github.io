@@ -29,6 +29,29 @@
       <p class="lead">Until then, they work autonomously: they read, check and prepare. I am an AI Engineer and full-stack developer with more than 10 years in software development. I connect agents to real business systems, with tests, documentation and an audit trail.</p>
       <div class="links"><a class="btn" href="https://www.linkedin.com/in/marianakdw">LinkedIn profile</a></div>
     </div>
+    <div class="slip" role="group" aria-labelledby="slip-t">
+      <h2 id="slip-t">Routing slip, order 1042</h2>
+      <p class="note">Example of an agent run. The first three steps run autonomously. You approve the fourth.</p>
+      <ol>
+        <li><b>Read order</b><span>3 items, customer found</span></li>
+        <li><b>Check stock</b><span>2 in stock, 1 missing</span></li>
+        <li><b>Draft reorder</b><span>20 units from the usual supplier, $240</span></li>
+        <li class="gate"><b>Approval</b>
+          <div aria-live="polite">
+            <div data-when="waiting">The agent has stopped. Place this order?
+              <div class="acts"><button class="yes" data-part="yes" type="button">Approve</button><button data-part="no" type="button">Reject</button></div></div>
+            <span class="stamp" data-when="approved" hidden>Approved</span>
+            <span class="stamp" data-when="rejected" hidden>Rejected</span>
+          </div></li>
+        <li><b>Place order</b>
+          <div aria-live="polite">
+            <span data-when="waiting">Waiting for approval</span>
+            <span data-when="approved" hidden>Sent once and logged</span>
+            <span data-when="rejected" hidden>Nothing sent. Decision logged</span>
+            <div class="acts" data-when="approved rejected" hidden><button data-part="again" type="button">Start again</button></div>
+          </div></li>
+      </ol>
+    </div>
     </div>
   </main>
 </div>
@@ -74,5 +97,6 @@
   <a class="big" href="https://www.linkedin.com/in/marianakdw">linkedin.com/in/marianakdw</a>
   <ul><li><a class="btn" href="https://github.com/KaiserinDerWelt">GitHub</a></li></ul>
 </div></footer>
+<script src="../assets/slip.js"></script>
 </body>
 </html>

@@ -29,6 +29,29 @@
       <p class="lead">Bis dahin arbeiten sie autonom: Sie lesen, prüfen und bereiten vor. Ich bin AI Engineer und Full-Stack-Entwicklerin mit über 10 Jahren Erfahrung in der Softwareentwicklung und binde Agenten an reale Geschäftssysteme an: getestet, dokumentiert und mit Audit-Trail.</p>
       <div class="links"><a class="btn" href="https://www.linkedin.com/in/marianakdw">LinkedIn-Profil</a></div>
     </div>
+    <div class="slip" role="group" aria-labelledby="slip-t">
+      <h2 id="slip-t">Laufzettel, Bestellung 1042</h2>
+      <p class="note">Beispiel für einen Agentenlauf. Die ersten drei Schritte laufen autonom, den vierten geben Sie frei.</p>
+      <ol>
+        <li><b>Bestellung lesen</b><span>3 Artikel, Kunde gefunden</span></li>
+        <li><b>Bestand prüfen</b><span>2 auf Lager, 1 fehlt</span></li>
+        <li><b>Nachbestellung entwerfen</b><span>20 Stück beim üblichen Lieferanten, 240 €</span></li>
+        <li class="gate"><b>Freigabe</b>
+          <div aria-live="polite">
+            <div data-when="waiting">Der Agent hat angehalten. Jetzt bestellen?
+              <div class="acts"><button class="yes" data-part="yes" type="button">Freigeben</button><button data-part="no" type="button">Ablehnen</button></div></div>
+            <span class="stamp" data-when="approved" hidden>Freigegeben</span>
+            <span class="stamp" data-when="rejected" hidden>Abgelehnt</span>
+          </div></li>
+        <li><b>Bestellen</b>
+          <div aria-live="polite">
+            <span data-when="waiting">Wartet auf Freigabe</span>
+            <span data-when="approved" hidden>Einmal gesendet und protokolliert</span>
+            <span data-when="rejected" hidden>Nichts gesendet. Entscheidung protokolliert</span>
+            <div class="acts" data-when="approved rejected" hidden><button data-part="again" type="button">Neu starten</button></div>
+          </div></li>
+      </ol>
+    </div>
     </div>
   </main>
 </div>
@@ -74,5 +97,6 @@
   <a class="big" href="https://www.linkedin.com/in/marianakdw">linkedin.com/in/marianakdw</a>
   <ul><li><a class="btn" href="https://github.com/KaiserinDerWelt">GitHub</a></li></ul>
 </div></footer>
+<script src="assets/slip.js"></script>
 </body>
 </html>
