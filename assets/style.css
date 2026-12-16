@@ -130,6 +130,13 @@ section{padding-block:clamp(64px,9vw,128px)}
 .big:hover{color:#fff}
 .contact ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:12px}
 
+/* Mini footer */
+.foot{background:var(--ink);color:#e6d6df;font-size:.95rem}
+.foot .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:0 32px;padding-block:12px}
+.foot p:nth-child(2){margin-right:auto}
+.foot a{display:inline-flex;align-items:center;min-height:44px;color:#fff;font-weight:600}
+.foot :focus-visible{outline-color:var(--blue)}
+
 @media(max-width:860px){
   .hero,.project,.two,.job,.areas>div,.stacklist>div{grid-template-columns:minmax(0,1fr)}
   .hero{gap:40px;padding-block:26px 56px}
