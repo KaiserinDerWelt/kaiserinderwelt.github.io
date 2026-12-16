@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Mariana De San Juan, AI Engineer</title>
+<meta name="description" content="AI Engineer y desarrolladora full-stack. Agentes de IA, servidores MCP y RAG con React, TypeScript, Python, .NET y Azure. Español, inglés, alemán.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://kaiserinderwelt.github.io/es/">
+<link rel="alternate" hreflang="de" href="https://kaiserinderwelt.github.io/">
+<link rel="alternate" hreflang="en" href="https://kaiserinderwelt.github.io/en/">
+<link rel="alternate" hreflang="es" href="https://kaiserinderwelt.github.io/es/">
+<link rel="alternate" hreflang="x-default" href="https://kaiserinderwelt.github.io/">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<div class="top">
+  <header class="wrap bar">
+    <span class="role">AI Engineer y desarrolladora full-stack</span>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menú"><span></span></button>
+    <div id="menu" class="menu">
+    <nav aria-label="Principal">
+      <a href="#work">Habilidades</a><a href="#projects">Proyectos</a><a href="#experience">Experiencia</a><a href="#contact">Contacto</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Idioma"><a href="../" lang="de" hreflang="de">Deutsch</a><a href="../en/" lang="en" hreflang="en">English</a></div>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <h1 class="name"><span>Mariana</span> <span class="b">De San Juan</span></h1>
+    <div class="hero">
+    <div>
+      <p class="claim">Desarrollo agentes de IA que esperan aprobación antes del paso crítico</p>
+      <p class="lead">Hasta ese punto trabajan de forma autónoma: leen, revisan y preparan. Soy AI Engineer y desarrolladora full-stack, con más de 10 años en desarrollo de software. Conecto agentes con sistemas de negocio reales, con pruebas, documentación y registro de auditoría.</p>
+      <div class="links"><a class="btn main" href="#projects">Ver proyectos</a><a class="btn" href="https://www.linkedin.com/in/marianakdw">Perfil de LinkedIn</a></div>
+    </div>
+    <div class="slip" role="group" aria-labelledby="slip-t">
+      <h2 id="slip-t">Hoja de ruta, pedido 1042</h2>
+      <p class="note">Ejemplo de una ejecución del agente. Los tres primeros pasos son autónomos. Usted aprueba el cuarto.</p>
+      <ol>
+        <li><b>Leer pedido</b><span>3 artículos, cliente encontrado</span></li>
+        <li><b>Revisar inventario</b><span>2 disponibles, falta 1</span></li>
+        <li><b>Preparar compra</b><span>20 unidades del proveedor habitual, 240 USD</span></li>
+        <li class="gate"><b>Aprobación</b>
+          <div aria-live="polite">
+            <div data-when="waiting">El agente se detuvo. ¿Hacer la compra?
+              <div class="acts"><button class="yes" data-part="yes" type="button">Aprobar</button><button data-part="no" type="button">Rechazar</button></div></div>
+            <span class="stamp" data-when="approved" hidden>Aprobado</span>
+            <span class="stamp" data-when="rejected" hidden>Rechazado</span>
+          </div></li>
+        <li><b>Comprar</b>
+          <div aria-live="polite">
+            <span data-when="waiting">En espera de aprobación</span>
+            <span data-when="approved" hidden>Enviado una sola vez y registrado</span>
+            <span data-when="rejected" hidden>No se envió nada. Decisión registrada</span>
+            <div class="acts" data-when="approved rejected" hidden><button data-part="again" type="button">Reiniciar</button></div>
+          </div></li>
+      </ol>
+    </div>
+    </div>
+  </main>
+</div>
+
+<section id="work"><div class="wrap">
+  <h2>En qué trabajo</h2>
+  <p class="intro">Llegué a la IA desde la automatización basada en reglas. Los resultados de la IA se validan antes de que activen una acción.</p>
+  <dl class="areas">
+    <div><dt>Agentes autónomos y MCP</dt><dd>Agentes que completan tareas por sí mismos con herramientas y piden aprobación en los pasos críticos, conectados a sistemas de negocio mediante servidores MCP</dd></div>
+    <div><dt>Recuperación (RAG)</dt><dd>Fragmentación, embeddings y búsqueda vectorial, para que las respuestas se basen en fuentes</dd></div>
+    <div><dt>Automatización</dt><dd>Automatización de procesos repetitivos con reglas y APIs, por ejemplo en la respuesta a incidentes</dd></div>
+    <div><dt>Desarrollo full-stack</dt><dd>Aplicaciones web y APIs que permiten usar los agentes y las automatizaciones dentro de una empresa</dd></div>
+  </dl>
+</div></section>
+
+<section id="tools" class="tools"><div class="wrap">
+  <h2>Mis herramientas</h2>
+  <p class="intro">Mi enfoque es el ecosistema abierto de IA de Meta: Llama y PyTorch, con WhatsApp como canal y modelos de protección que revisan entradas y salidas.</p>
+  <dl class="stacklist">
+    <div><dt>Modelos</dt><dd><ul><li>Llama</li><li>PyTorch</li><li>Llama Stack</li><li>Ollama</li><li>Azure OpenAI</li><li>Fine-tuning</li></ul></dd></div>
+    <div><dt>Agentes</dt><dd><ul><li>MCP</li><li>Function calling</li><li>Prompt engineering</li><li>WhatsApp Cloud API</li></ul></dd></div>
+    <div><dt>Seguridad de IA</dt><dd><ul><li>Llama Guard</li><li>Prompt Guard</li></ul></dd></div>
+    <div><dt>RAG y datos</dt><dd><ul><li>Supabase</li><li>pgvector</li><li>Azure AI Search</li><li>SQL Server</li></ul></dd></div>
+    <div><dt>Automatización</dt><dd><ul><li>ServiceNow</li><li>Power Automate</li><li>PowerShell</li></ul></dd></div>
+    <div><dt>Desarrollo</dt><dd><ul><li>Python</li><li>TypeScript</li><li>React</li><li>C#</li><li>.NET</li><li>Azure</li></ul></dd></div>
+    <div><dt>Programación con IA</dt><dd><ul><li>Claude</li><li>OpenAI Codex</li></ul></dd></div>
+  </dl>
+</div></section>
+
+<section id="projects" class="projects"><div class="wrap">
+  <h2>Proyectos para revisar</h2>
+  <article class="project">
+    <div>
+      <h3>PlaybooksWikis</h3>
+      <p>En un equipo de seguridad hay que encontrar rápido el playbook correcto para cada incidente y poder confiar en él. Este proyecto publica los playbooks en un sitio privado y agrega un agente que responde preguntas sobre ellos y cita la sección que usó.</p>
+      <p class="stack">PowerShell, .NET 10, Azure OpenAI, Azure AI Search, Bicep</p>
+      <p class="status">Implementación de referencia. No está desplegada y el contenido de ejemplo es ficticio.</p>
+      <p class="go"><a class="btn" href="https://github.com/KaiserinDerWelt/PlaybooksWikis">PlaybooksWikis en GitHub</a></p>
+    </div>
+    <div class="how"><h4>Del archivo a la respuesta con cita</h4>
+      <ol><li>Validar los archivos Markdown y buscar secretos en ellos. Cualquier error detiene la ejecución.</li><li>Generar el sitio e indexar cada página por encabezado.</li><li>Probar el nuevo índice con 60 preguntas de evaluación. Si no alcanza el umbral, no se publica nada.</li><li>Desplegar en staging, hacer una prueba rápida y pasar a producción.</li><li>El agente responde con una cita o se niega a responder.</li></ol>
+    </div>
+  </article>
+  <article class="project">
+    <div>
+      <h3>Agent Justino</h3>
+      <p>Las reglas oficiales para viajar con un perro entre México y Estados Unidos son difíciles de encontrar y de entender. Agent Justino las explica en español sencillo y usa solo los documentos oficiales que tiene cargados.</p>
+      <p class="stack">React 19, TypeScript, Supabase pgvector, Ollama, Vercel</p>
+      <p class="status">Proyecto de hackathon con demo en línea.</p>
+      <p class="go"><a class="btn" href="https://agent-mascota-pet-viajera-mexico-us.vercel.app/">Probar Agent Justino</a><a class="btn" href="https://github.com/KaiserinDerWelt/Agent-MascotaPetViajera-Mexico-USA">Agent Justino en GitHub</a></p>
+    </div>
+    <div class="how"><h4>De la pregunta a la respuesta</h4>
+      <ol><li>Dividir los PDF oficiales en fragmentos y guardarlos con sus embeddings.</li><li>Convertir la pregunta en un embedding y encontrar los fragmentos más cercanos.</li><li>Un modelo de lenguaje abierto redacta la respuesta solo con esos fragmentos.</li><li>Si el modelo no está disponible, se muestra el texto del documento.</li></ol>
+    </div>
+  </article>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <h2>Experiencia</h2>
+  <div class="jobs">
+    <article class="job"><p class="when"><b>2025</b>Mayo de 2025 a la fecha</p><div><h3>Artificial Intelligence Engineer</h3><p class="where">Empresa de Estados Unidos, nombre confidencial</p>
+      <ul><li>Desarrollo de un servidor MCP que pone aplicaciones externas y sistemas de negocio a disposición de los agentes de IA como herramientas.</li><li>Diseño de flujos que asignan tareas a agentes especializados, con tool calling y memoria de conversación.</li><li>Integración de LLM mediante APIs, con diseño de prompts, búsqueda semántica y recuperación con grafos de conocimiento.</li><li>Desarrollo de una solución de gestión de pedidos con IA para comercio minorista, desde la entrada del pedido hasta la salida de mercancía, con integración de Shopify, registro de auditoría completo y procesamiento idempotente.</li><li>Objetivo: menos trabajo manual y una transición gradual a procesos autónomos con agentes, empezando con aprobación humana en cada paso crítico.</li></ul></div></article>
+    <article class="job"><p class="when"><b>2023</b>Abril de 2023 a marzo de 2025</p><div><h3>Software Engineer, Automatización</h3><p class="where">abtis, Alemania</p>
+      <ul><li>Desarrollo de automatizaciones para la respuesta a incidentes en ServiceNow con C#, .NET, PowerShell y APIs REST, con datos de Microsoft Sentinel y Defender.</li><li>Mejora de las reglas de automatización con hallazgos del triaje de alertas en el centro de operaciones de seguridad.</li><li>Uso de prompt engineering con GPT-4 para evaluar la viabilidad de las reglas antes de liberarlas.</li></ul></div></article>
+    <article class="job"><p class="when"><b>2020</b>Abril de 2020 a abril de 2023</p><div><h3>Software Application Developer</h3><p class="where">abtis, Alemania</p>
+      <ul><li>Desarrollo de aplicaciones web empresariales a la medida con React, TypeScript, C# y .NET Core.</li><li>Integración de aplicaciones de negocio en los entornos de Microsoft 365 de los clientes.</li><li>Desarrollo y mantenimiento de APIs REST y su despliegue en Azure.</li></ul></div></article>
+    <article class="job"><p class="when"><b>2018</b>Abril de 2018 a abril de 2020</p><div><h3>SharePoint Developer</h3><p class="where">Merck KGaA, Darmstadt, Alemania</p>
+      <ul><li>Desarrollo de soluciones web a la medida con JavaScript y SharePoint Framework.</li><li>Liderazgo del diseño y la implementación de un sistema de gestión documental en SharePoint Online, con flujos automatizados en Power Automate.</li></ul></div></article>
+    <article class="job"><p class="when"><b>2015</b>Primer paso</p><div><h3>Desarrollo web</h3><p class="where">Inicio de mi carrera en software</p></div></article>
+  </div>
+</div></section>
+
+<section class="edu"><div class="wrap two">
+  <div><h2>Formación</h2><ul>
+    <li><b>Maestría en Ingeniería, Seguridad de Sistemas de Información</b><span>Universidad Internacional de La Rioja, concluida</span><span>Con evaluación para Alemania de la ZAB (oficina central de educación extranjera)</span></li>
+    <li><b>Ingeniería en Desarrollo de Software</b><span>Universidad Abierta y a Distancia de México</span><span>Con evaluación para Alemania de la ZAB (oficina central de educación extranjera)</span></li>
+    <li><b>Inteligencia Artificial Aplicada con Llama</b><span>Centro de Formación en IA, México, concluido</span><span>Llama, PyTorch, WhatsApp Cloud API, RAG, fine-tuning, Llama Guard</span></li></ul></div>
+  <div><h2>Idiomas</h2><ul>
+    <li><b>Español</b><span>Nativo o bilingüe</span></li><li><b>Inglés</b><span>Nativo o bilingüe</span></li><li><b>Alemán</b><span>B1, certificado Goethe</span></li></ul></div>
+</div></section>
+
+<section id="puggita" class="adopt"><div class="wrap">
+  <img src="../assets/pug-mx.svg" width="332" height="362" alt="Ilustración: pug con aureola, alas de ángel, suéter azul de punto, sombrero y pañuelo con los colores de la bandera de México">
+  <div class="say"><h2>Puggita busca un hogar</h2><p>Puggita es el compañero que creé para ChatGPT. Con este enlace puede agregarlo a su propio ChatGPT.</p></div>
+  <div><a class="btn" href="https://chatgpt.com/s/sharepet_6b1ab658430c8191a9c5c43c3cc7bb63" target="_blank" rel="noopener">Adoptar a Puggita</a><p class="hint">Abre ChatGPT en una pestaña nueva.</p></div>
+</div></section>
+
+<footer id="contact" class="contact"><div class="wrap">
+  <h2>Contacto</h2>
+  <p>Busco puestos de AI Engineer en Alemania: presenciales o remotos dentro de Alemania.</p>
+  <a class="big" href="https://www.linkedin.com/in/marianakdw">linkedin.com/in/marianakdw</a>
+  <ul><li><a class="btn" href="https://github.com/KaiserinDerWelt">GitHub</a></li></ul>
+</div></footer>
+<script src="../assets/menu.js"></script>
+<script src="../assets/slip.js"></script>
+</body>
+</html>
