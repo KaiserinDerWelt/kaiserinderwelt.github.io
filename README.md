@@ -15,4 +15,7 @@ Static site for GitHub Pages: plain HTML, CSS and two small scripts. No build st
 
 Every text change must be made in all three HTML files.
 
+When `style.css`, `menu.js` or `slip.js` changes, raise the `?v=` number in all three HTML files. Otherwise browsers
+can combine the new page with an old cached file.
+
 Preview: `python3 -m http.server`, then open http://localhost:8000/
