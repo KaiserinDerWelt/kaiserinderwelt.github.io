@@ -104,13 +104,13 @@
   <article class="project">
     <div>
       <h3>Agent Justino</h3>
-      <p>Die offiziellen Regeln für Reisen mit Hund zwischen Mexiko und den USA sind schwer zu finden und schwer zu verstehen. Agent Justino erklärt sie in einfachem mexikanischem Spanisch und nutzt dafür nur die hinterlegten offiziellen Dokumente.</p>
-      <p class="stack">React 19, TypeScript, Supabase pgvector, Ollama, Vercel</p>
-      <p class="status">Hackathon-Projekt mit Live-Demo.</p>
-      <p class="go"><a class="btn" href="https://agent-mascota-pet-viajera-mexico-us.vercel.app/">Agent Justino ausprobieren (Spanisch)</a><a class="btn" href="https://github.com/KaiserinDerWelt/Agent-MascotaPetViajera-Mexico-USA">Agent Justino auf GitHub</a></p>
+      <p>Die offiziellen Regeln für Reisen mit Hund zwischen Mexiko und den USA sind schwer zu finden und schwer zu verstehen. Agent Justino erklärt sie in einfachem Spanisch oder Englisch und nutzt dafür nur Dokumente der mexikanischen Behörde SENASICA.</p>
+      <p class="stack">React 19, TypeScript, Transformers.js, Supabase pgvector, Ollama Cloud, Vercel</p>
+      <p class="status">Hackathon-Projekt, seitdem weiterentwickelt. Live-Demo auf Spanisch und Englisch.</p>
+      <p class="go"><a class="btn" href="https://agent-mascota-pet-viajera-mexico-us.vercel.app/?lang=en">Agent Justino ausprobieren (Englisch)</a><a class="btn" href="https://github.com/KaiserinDerWelt/Agent-MascotaPetViajera-Mexico-USA/blob/main/README.de.md">Agent Justino auf GitHub</a></p>
     </div>
     <div class="how"><h4>Von der Frage zur Antwort</h4>
-      <ol><li>Die offiziellen PDFs in Abschnitte teilen und mit ihren Embeddings speichern.</li><li>Die Frage in ein Embedding umwandeln und die ähnlichsten Abschnitte finden.</li><li>Ein offenes Sprachmodell formuliert die Antwort nur aus diesen Abschnitten.</li><li>Ist das Modell nicht verfügbar, wird stattdessen der Dokumenttext angezeigt.</li></ol>
+      <ol><li>Die offiziellen Dokumente in kurze Abschnitte teilen und mit ihren Embeddings in Supabase speichern.</li><li>Die Frage direkt in der Serverfunktion der App in ein Embedding umwandeln. Englische Fragen werden vorher um die spanischen Fachbegriffe ergänzt.</li><li>Mit hybrider Suche, nach Bedeutung und im Volltext, die passenden Abschnitte finden.</li><li>Ein offenes Sprachmodell formuliert die Antwort nur aus diesen Abschnitten. Ist kein Modell verfügbar, werden die Abschnitte zitiert.</li></ol>
     </div>
   </article>
 </div></section>

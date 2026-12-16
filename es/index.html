@@ -104,13 +104,13 @@
   <article class="project">
     <div>
       <h3>Agent Justino</h3>
-      <p>Las reglas oficiales para viajar con un perro entre México y Estados Unidos son difíciles de encontrar y de entender. Agent Justino las explica en español sencillo y usa solo los documentos oficiales que tiene cargados.</p>
-      <p class="stack">React 19, TypeScript, Supabase pgvector, Ollama, Vercel</p>
-      <p class="status">Proyecto de hackathon con demo en línea.</p>
-      <p class="go"><a class="btn" href="https://agent-mascota-pet-viajera-mexico-us.vercel.app/">Probar Agent Justino</a><a class="btn" href="https://github.com/KaiserinDerWelt/Agent-MascotaPetViajera-Mexico-USA">Agent Justino en GitHub</a></p>
+      <p>Las reglas oficiales para viajar con un perro entre México y Estados Unidos son difíciles de encontrar y de entender. Agent Justino las explica en español o inglés sencillo y usa solo documentos de SENASICA.</p>
+      <p class="stack">React 19, TypeScript, Transformers.js, Supabase pgvector, Ollama Cloud, Vercel</p>
+      <p class="status">Proyecto de hackathon que sigue en desarrollo. Demo en línea en español e inglés.</p>
+      <p class="go"><a class="btn" href="https://agent-mascota-pet-viajera-mexico-us.vercel.app/?lang=es">Probar Agent Justino</a><a class="btn" href="https://github.com/KaiserinDerWelt/Agent-MascotaPetViajera-Mexico-USA/blob/main/README.es.md">Agent Justino en GitHub</a></p>
     </div>
     <div class="how"><h4>De la pregunta a la respuesta</h4>
-      <ol><li>Dividir los PDF oficiales en fragmentos y guardarlos con sus embeddings.</li><li>Convertir la pregunta en un embedding y encontrar los fragmentos más cercanos.</li><li>Un modelo de lenguaje abierto redacta la respuesta solo con esos fragmentos.</li><li>Si el modelo no está disponible, se muestra el texto del documento.</li></ol>
+      <ol><li>Dividir los documentos oficiales en fragmentos cortos y guardarlos en Supabase con sus embeddings.</li><li>Convertir la pregunta en un embedding dentro de la función de servidor de la app. A las preguntas en inglés se les agregan antes los términos en español.</li><li>Encontrar los mejores fragmentos con búsqueda híbrida, por significado y por texto completo.</li><li>Un modelo de lenguaje abierto redacta la respuesta solo con esos fragmentos. Si no hay un modelo disponible, se citan los fragmentos.</li></ol>
     </div>
   </article>
 </div></section>
