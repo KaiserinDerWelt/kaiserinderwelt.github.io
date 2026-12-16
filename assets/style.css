@@ -37,8 +37,12 @@ a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:2px}
 .bar nav{display:flex;flex-wrap:wrap;gap:0 22px}
 .bar a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
 .bar a:hover{text-decoration:underline}
-.menu{display:flex;flex-wrap:wrap;gap:0 34px}
-.lang{display:flex;gap:0 18px}
+.menu{display:flex;flex-wrap:wrap;align-items:center;gap:0 24px}
+/* Language switch: codes on desktop, full names in the mobile menu */
+.lang{display:flex;align-items:center;gap:4px}
+.lang a,.lang .now{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px}
+.lang .now{min-height:36px;min-width:40px;background:var(--blue);color:var(--ink)}
+.lang .full{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .burger{display:none}
 .name{color:var(--blue);font-size:11.45cqw;line-height:.8;white-space:nowrap;padding-block:.12em .16em;margin-left:-.03em}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px 72px;align-items:start;padding-block:36px 88px}
@@ -160,7 +164,11 @@ section{padding-block:clamp(64px,9vw,128px)}
   .js .menu nav{display:block}
   .js .menu a{display:flex;min-height:60px;border-bottom:2px solid var(--ink);font:900 2rem/1 var(--display)}
   .js .menu .lang{gap:0 28px;margin-top:6px}
-  .js .menu .lang a{border:0;min-height:52px;font:700 1.1rem var(--text);text-decoration:underline}
+  .js .menu .lang a,.js .menu .lang .now{display:flex;min-width:0;min-height:52px;border:0;background:none;font:700 1.1rem var(--text)}
+  .js .menu .lang a{text-decoration:underline}
+  .js .menu .lang .now{order:-1;padding:0 12px;min-height:36px;background:var(--ink);color:#fff}
+  .js .lang .code{display:none}
+  .js .lang .full{position:static;width:auto;height:auto;overflow:visible;clip-path:none}
   .js .menu :focus-visible{outline-color:var(--purple)}
 }
 @media(prefers-reduced-motion:reduce){.burger span::before,.burger span::after{transition:none}}
