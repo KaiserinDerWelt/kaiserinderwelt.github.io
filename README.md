@@ -1,6 +1,6 @@
 # Personal website
 
-Static site for GitHub Pages: plain HTML, CSS and two small scripts. No build step, no external requests.
+Static site for GitHub Pages: plain HTML, CSS and two small scripts. No build step, one external request: GoatCounter for anonymous visitor statistics.
 
 | Path | Content |
 | --- | --- |
