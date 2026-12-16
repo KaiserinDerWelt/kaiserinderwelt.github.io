@@ -68,12 +68,12 @@ section{padding-block:clamp(64px,9vw,128px)}
 .areas>div{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:8px 56px;padding:26px 0 28px;border-bottom:2px solid var(--ink)}
 .areas dt{font-weight:900;font-size:clamp(2.2rem,4.7vw,4.1rem);line-height:1}
 
-/* Tools: names set large, because they are the content */
+/* Tools: one line per group on desktop */
 .tools{background:var(--purple);color:#fff}
 .stacklist{margin-top:clamp(36px,5vw,64px);border-top:8px solid var(--blue)}
-.stacklist>div{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:8px 40px;align-items:baseline;padding:20px 0 22px;border-bottom:2px solid #8a4a72}
-.stacklist dt{font-weight:700;font-size:1.15rem}
-.stacklist ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px 1.1em;font-size:clamp(1.8rem,3.4vw,2.9rem);line-height:1.02;color:var(--blue)}
+.stacklist>div{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:8px 40px;align-items:baseline;padding:15px 0 16px;border-bottom:1px solid #8a4a72}
+.stacklist dt{font-weight:600;font-size:1.05rem}
+.stacklist ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:4px 1.3em;font-size:clamp(1.35rem,2vw,1.7rem);font-weight:800;line-height:1.2;letter-spacing:.01em;color:var(--blue)}
 
 .projects{background:var(--blue)}
 .project{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 72px;margin-top:clamp(40px,5vw,64px);padding-top:28px;border-top:8px solid var(--ink)}
