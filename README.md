@@ -6,12 +6,13 @@ Static site for GitHub Pages: plain HTML, CSS and two small scripts. No build st
 | --- | --- |
 | `index.html` | German page (main language) |
 | `en/index.html` | English page |
-| `assets/style.css` | Styles for both pages |
+| `es/index.html` | Spanish page |
+| `assets/style.css` | Styles for all pages |
 | `assets/menu.js` | Mobile menu |
 | `assets/slip.js` | Approve/reject step on the routing slip |
-| `assets/pug-de.svg`, `assets/pug-mx.svg` | Puggita: Bavarian on the German page, Mexican on the English page |
+| `assets/pug-de.svg`, `assets/pug-mx.svg` | Puggita: Bavarian on the German page, Mexican on the English and Spanish pages |
 | `assets/fonts/` | Big Shoulders and Hanken Grotesk (SIL Open Font License), self-hosted |
 
-Every text change must be made in both HTML files.
+Every text change must be made in all three HTML files.
 
 Preview: `python3 -m http.server`, then open http://localhost:8000/
