@@ -1,12 +1,13 @@
 # Personal website
 
-Static site for GitHub Pages: plain HTML, CSS and one small script. No build step, no external requests.
+Static site for GitHub Pages: plain HTML, CSS and two small scripts. No build step, no external requests.
 
 | Path | Content |
 | --- | --- |
 | `index.html` | German page (main language) |
 | `en/index.html` | English page |
 | `assets/style.css` | Styles for both pages |
+| `assets/menu.js` | Mobile menu |
 | `assets/slip.js` | Approve/reject step on the routing slip |
 | `assets/pug-de.svg`, `assets/pug-mx.svg` | Puggita: Bavarian on the German page, Mexican on the English page |
 | `assets/fonts/` | Big Shoulders and Hanken Grotesk (SIL Open Font License), self-hosted |
