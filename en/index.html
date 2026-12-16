@@ -104,13 +104,13 @@
   <article class="project">
     <div>
       <h3>Agent Justino</h3>
-      <p>The official rules for taking a dog between Mexico and the USA are hard to find and hard to read. Agent Justino explains them in plain Mexican Spanish, using only the official documents loaded into it.</p>
-      <p class="stack">React 19, TypeScript, Supabase pgvector, Ollama, Vercel</p>
-      <p class="status">Hackathon project with a live demo.</p>
-      <p class="go"><a class="btn" href="https://agent-mascota-pet-viajera-mexico-us.vercel.app/">Try Agent Justino (Spanish)</a><a class="btn" href="https://github.com/KaiserinDerWelt/Agent-MascotaPetViajera-Mexico-USA">Agent Justino on GitHub</a></p>
+      <p>The official rules for taking a dog between Mexico and the USA are hard to find and hard to read. Agent Justino explains them in plain Spanish or English, using only documents from SENASICA, the Mexican authority.</p>
+      <p class="stack">React 19, TypeScript, Transformers.js, Supabase pgvector, Ollama Cloud, Vercel</p>
+      <p class="status">Hackathon project, developed further since. Live demo in Spanish and English.</p>
+      <p class="go"><a class="btn" href="https://agent-mascota-pet-viajera-mexico-us.vercel.app/?lang=en">Try Agent Justino</a><a class="btn" href="https://github.com/KaiserinDerWelt/Agent-MascotaPetViajera-Mexico-USA">Agent Justino on GitHub</a></p>
     </div>
     <div class="how"><h4>From question to answer</h4>
-      <ol><li>Split the official PDFs into chunks and store them with their embeddings.</li><li>Turn the question into an embedding and find the closest chunks.</li><li>An open language model writes the answer from those chunks only.</li><li>If the model is unavailable, show the document text instead.</li></ol>
+      <ol><li>Split the official documents into short passages and store them in Supabase with their embeddings.</li><li>Turn the question into an embedding inside the app's own server function. English questions first get the matching Spanish terms.</li><li>Find the best passages with hybrid search, by meaning and by full text.</li><li>An open language model writes the answer from those passages only. If no model is available, the passages are quoted instead.</li></ol>
     </div>
   </article>
 </div></section>
